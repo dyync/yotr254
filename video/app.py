@@ -70,8 +70,8 @@ def generate_image(
     negative_prompt: str = "",
     use_negative_prompt: bool = False,
     seed: int = 0,
-    width: int = 1024,
-    height: int = 1024,
+    width: int = 768,
+    height: int = 768,
     guidance_scale: float = 3.0,
     randomize_seed: bool = False
 ):
